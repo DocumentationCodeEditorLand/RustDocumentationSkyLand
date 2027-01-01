@@ -1,4 +1,4 @@
-# [Sky][Sky] 🌌 - Rust documentation
+# [`Sky`][Sky] 🌌 - Rust documentation
 
 This Element carries no Rust source: it is a TypeScript Element, so there is no
 `cargo doc` tree to publish here.
